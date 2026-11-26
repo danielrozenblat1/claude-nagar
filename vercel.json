@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "claudenagar.co.il" }],
+      "destination": "https://emanuelnajar.co.il/$1",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "www.claudenagar.co.il" }],
+      "destination": "https://emanuelnajar.co.il/$1",
+      "permanent": true
+    }
+  ]
+}
